@@ -72,7 +72,7 @@ local function addSign(parent: Instance, text: string, cf: CFrame, width: number
 end
 
 local function addTree(parent: Instance, origin: Vector3, scale: number)
-	local trunk = makePart(parent, "PalmTrunk", Vector3.new(1.1, 7, 1.1) * scale, CFrame.new(origin + Vector3.new(0, 3.5 * scale, 0)) * CFrame.Angles(0, 0, math.rad(-9)), C.StoneDark, Enum.Material.Wood)
+	local trunk = makePart(parent, "PalmTrunk", Vector3.new(1.1, 7, 1.1) * scale, CFrame.new(origin + Vector3.new(0, 3.5 * scale, 0)) * CFrame.Angles(0, 0, math.rad(81)), C.StoneDark, Enum.Material.Wood)
 	trunk.Shape = Enum.PartType.Cylinder
 	for i = 1, 5 do
 		local angle = (math.pi * 2 / 5) * i
@@ -161,7 +161,7 @@ local function buildMap()
 
 	for stage = 1, 30 do
 		local x = math.sin(stage * 0.72) * 15
-		local z = -53 - stage * 13
+		local z = -42 - stage * 12.5
 		local y = 8 + stage * 2.2
 		local pos = Vector3.new(x, y, z)
 		local size = (stage % 4 == 0) and Vector3.new(11, 1.4, 11) or Vector3.new(8, 1.2, 8)
@@ -202,12 +202,12 @@ local function buildMap()
 	end
 
 	-- Finish island and trophy.
-	local finish = Vector3.new(0, 78, -455)
+	local finish = Vector3.new(0, 78, -445)
 	makePart(islands, "FinishIsland", Vector3.new(54, 7, 54), CFrame.new(finish), C.Stone, Enum.Material.Marble)
 	makePart(islands, "FinishLowerRock", Vector3.new(38, 13, 38), CFrame.new(finish + Vector3.new(0, -9, 0)), C.StoneDark, Enum.Material.Rock)
 	makePart(course, "FinishPlatform", Vector3.new(30, 1.5, 30), CFrame.new(finish + Vector3.new(0, 4.3, 0)), C.Gold, Enum.Material.Neon)
 	addSign(course, "LEGENDARY!", CFrame.new(finish + Vector3.new(0, 13, -19)), 20, 5, C.Gold)
-	local trophy = makePart(course, "SkyTrophy", Vector3.new(5, 9, 5), CFrame.new(finish + Vector3.new(0, 11, 0)), C.Gold, Enum.Material.Metal)
+	local trophy = makePart(course, "SkyTrophy", Vector3.new(5, 9, 5), CFrame.new(finish + Vector3.new(0, 11, 0)) * CFrame.Angles(0, 0, math.rad(90)), C.Gold, Enum.Material.Metal)
 	trophy.Shape = Enum.PartType.Cylinder
 	local trophyLight = Instance.new("PointLight")
 	trophyLight.Color = C.Gold
