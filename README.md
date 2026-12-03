@@ -1,29 +1,34 @@
-# Parkour Legends — Builder
+# THE CHAOS — World Builder
 
-Ferramenta inicial para construir o mapa de **Parkour Legends** no Rustudio Android.
+Projeto de construção do mundo inicial de **THE CHAOS**, pensado para um jogo Roblox colorido, acolhedor e divertido, desenvolvido e testado pelo Rustudio Android.
 
-## Visão da primeira versão
+## Direção visual
 
-Um arquipélago suspenso sobre as nuvens, com um lobby central de pedra clara, detalhes turquesa e dourados, cachoeiras, vegetação tropical e uma rota de parkour com 30 obstáculos progressivos.
+Um mundo de jardim e vila: gramados verdes, flores grandes, árvores fofinhas, caminhos de terra, cercas de madeira, casinhas coloridas, ovos misteriosos e cantinhos secretos. A inspiração é a linguagem visual de jogos de coleção e jardinagem do Roblox — sem estética futurista ou neon.
 
 ## Estrutura
 
-- `Plugins/MapBuilder.plugin.lua` — plugin Luau que gera o cenário dentro do editor.
-- `Docs/MAP-DESIGN.md` — conceito visual e organização do mapa.
+- `Plugins/MapBuilder.plugin.lua` — plugin Luau que gera o mundo dentro do editor.
+- `Docs/MAP-DESIGN.md` — conceito visual e organização do cenário.
 - `Docs/ANDROID-TESTING.md` — como testar no Rustudio pelo Android.
 
-## Como funciona
+## O que o Builder cria
 
-O plugin cria uma pasta chamada `ParkourLegends_Map` no Workspace. Ao gerar novamente, ele substitui somente essa pasta, sem apagar construções que estejam fora dela.
+- Praça de entrada com spawn e letreiro THE CHAOS.
+- Oito jardins individuais cercados, cada um com casinha e canteiros.
+- Loja de ovos misteriosos e loja de sementes.
+- Lago com ponte, bosque misterioso, árvores, cogumelos e flores.
+- Iluminação diurna e paleta pastel.
 
-A primeira versão cria o cenário e os pontos de checkpoint como peças identificadas por atributos. A lógica de progresso, salvamento e recompensas será adicionada em uma etapa separada, depois de validar a construção no Rustudio.
+O plugin cria `Workspace.TheChaos_Map`. Ao gerar novamente, substitui somente essa pasta, sem apagar construções que estejam fora dela.
 
-## Compatibilidade
+## Etapa atual e limitações
 
-O projeto usa Luau e APIs comuns do Roblox Studio. O Rustudio Android informa suporte à execução de plugins, mas a compatibilidade de cada API deve ser testada no aparelho. Nenhuma publicação no Roblox é feita automaticamente.
+Esta entrega constrói o cenário 3D. Os ovos, canteiros, lojas e jardins são elementos visuais preparados para receber sistemas de jogo depois. Ainda não existem incubação, pets funcionais, plantio/crescimento, roubo entre jogadores, economia, salvamento ou eventos automáticos. Essas mecânicas serão desenvolvidas e testadas em etapas separadas.
 
-## Segurança
+## Compatibilidade e segurança
 
-- O plugin só remove a pasta que ele próprio criou.
+- Usa Luau e instâncias nativas do Roblox.
 - Não usa HTTP, arquivos externos, credenciais ou serviços de terceiros.
-- Não altera projetos na nuvem nem publica experiências.
+- Não publica a experiência automaticamente.
+- O Rustudio Android informa suporte a plugins, mas a compatibilidade precisa ser validada no aparelho.
