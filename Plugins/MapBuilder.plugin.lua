@@ -182,8 +182,8 @@ local function buildMap()
 	spawn.Color = C.Pink
 	spawn.Material = Enum.Material.SmoothPlastic
 	spawn.Parent = hub
-	part(hub, "FountainBase", Vector3.new(13, 1.2, 13), CFrame.new(0, 1.5, -17), C.Cream, Enum.Material.Marble, Enum.PartType.Cylinder)
-	part(hub, "FountainWater", Vector3.new(10, 0.35, 10), CFrame.new(0, 2.2, -17), C.Water, Enum.Material.Glass, Enum.PartType.Cylinder)
+	part(hub, "FountainBase", Vector3.new(13, 1.2, 13), CFrame.new(0, 1.5, -17) * CFrame.Angles(0, 0, math.rad(90)), C.Cream, Enum.Material.Marble, Enum.PartType.Cylinder)
+	part(hub, "FountainWater", Vector3.new(10, 0.35, 10), CFrame.new(0, 2.2, -17) * CFrame.Angles(0, 0, math.rad(90)), C.Water, Enum.Material.Glass, Enum.PartType.Cylinder)
 	part(hub, "FountainStem", Vector3.new(2, 4, 2), CFrame.new(0, 4, -17), C.Cream, Enum.Material.Marble)
 	ball(hub, "FountainTop", Vector3.new(0, 6.4, -17), Vector3.new(4, 4, 4), C.Water)
 	sign(hub, "THE CHAOS", "Um mundinho cheio de surpresas!", Vector3.new(0, 10, -35), 28, C.Pink)
@@ -237,8 +237,8 @@ local function buildMap()
 	end
 
 	-- A friendly pond and a tiny bridge.
-	part(decorations, "PondBank", Vector3.new(48, 1, 34), CFrame.new(0, 0.5, 83), C.Dirt, Enum.Material.Ground, Enum.PartType.Cylinder)
-	part(decorations, "PondWater", Vector3.new(42, 0.45, 28), CFrame.new(0, 1.1, 83), C.Water, Enum.Material.Glass, Enum.PartType.Cylinder)
+	part(decorations, "PondBank", Vector3.new(48, 1, 34), CFrame.new(0, 0.5, 83) * CFrame.Angles(0, 0, math.rad(90)), C.Dirt, Enum.Material.Ground, Enum.PartType.Cylinder)
+	part(decorations, "PondWater", Vector3.new(42, 0.45, 28), CFrame.new(0, 1.1, 83) * CFrame.Angles(0, 0, math.rad(90)), C.Water, Enum.Material.Glass, Enum.PartType.Cylinder)
 	part(decorations, "PondBridge", Vector3.new(12, 1, 34), CFrame.new(0, 2, 83), C.WoodLight, Enum.Material.Wood)
 	for i = 1, 8 do
 		local a = math.rad(i * 45)
